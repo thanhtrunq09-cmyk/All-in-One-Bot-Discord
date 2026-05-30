@@ -1,0 +1,82 @@
+{
+    "token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+    "globalAdmins": [
+        "YOUR_DISCORD_USER_ID_1",
+        "YOUR_DISCORD_USER_ID_2"
+    ],
+    "allowed_role": "REPLACE_WITH_ALLOWED_ROLE_ID",
+    "logChannelId": "REPLACE_WITH_ANTI_SPAM_LOG_CHANNEL_ID",
+    "api": {
+        "url": "http://yourdomain.com/keyauth/bot_api.php",
+        "secret": "YOUR_KEYAUTH_SECRET_KEY_HERE"
+    },
+    "whitelist": {
+        "roles": [
+            "admin",
+            "owner",
+            "support"
+        ],
+        "roleIds": [
+            "ROLE_ID_1",
+            "ROLE_ID_2",
+            "ROLE_ID_3"
+        ]
+    },
+    "systems": {
+        "verifyRoleId": "REPLACE_WITH_VERIFIED_MEMBER_ROLE_ID",
+        "guildIds": [
+            "PRIMARY_GUILD_ID_HERE",
+            "SECONDARY_GUILD_ID_HERE"
+        ],
+        "unverifyRoleIds": [
+            "UNVERIFIED_ROLE_ID_1",
+            "UNVERIFIED_ROLE_ID_2"
+        ],
+        "supportRoleIds": [
+            "SUPPORT_ROLE_ID_1",
+            "SUPPORT_ROLE_ID_2"
+        ],
+        "ticketCategoryId": "REPLACE_WITH_TICKET_CATEGORY_ID",
+        "ticketLogChannelId": "REPLACE_WITH_TICKET_TRANSCRIPT_LOG_CHANNEL_ID",
+        "genkeyChannelId": "REPLACE_WITH_GENKEY_LOG_CHANNEL_ID",
+        "levelUpChannelId": "REPLACE_WITH_LEVEL_UP_NOTIFY_CHANNEL_ID"
+    },
+    "punishments": {
+        "cloneAgeDays": 7,
+        "cloneAction": "timeout",
+        "timeoutDurationMs": 3600000
+    },
+    "antiImage": {
+        "maxAttachments": 4,
+        "timeWindowMs": 10000
+    },
+    "blacklistedDomains": [
+        "discord.gg",
+        "discordapp.com",
+        "discord.com/invite",
+        "bit.ly",
+        "tinyurl.com",
+        "cutt.ly",
+        "shorte.st",
+        "drive.google.com",
+        "mediafire.com",
+        "youtube.com",
+        "tiktok.com"
+    ],
+    "leveling": {
+        "cooldownSeconds": 15,
+        "minXp": 20,
+        "maxXp": 30,
+        "roles": {
+            "3": "ROLE_ID_FOR_LEVEL_3",
+            "6": "ROLE_ID_FOR_LEVEL_6",
+            "9": "ROLE_ID_FOR_LEVEL_9",
+            "12": "ROLE_ID_FOR_LEVEL_12",
+            "15": "ROLE_ID_FOR_LEVEL_15",
+            "18": "ROLE_ID_FOR_LEVEL_18",
+            "21": "ROLE_ID_FOR_LEVEL_21",
+            "24": "ROLE_ID_FOR_LEVEL_24",
+            "27": "ROLE_ID_FOR_LEVEL_27"
+        }
+    }
+}

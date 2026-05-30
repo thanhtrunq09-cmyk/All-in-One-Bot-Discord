@@ -1,0 +1,24 @@
+# Thư mục cài đặt thư viện nặng
+node_modules/
+
+# Tệp tin chứa Token thật và khóa bí mật bảo mật
+config.json
+config2.json
+config3.json
+config4.json
+
+# Cơ sở dữ liệu cục bộ chứa thông tin khách hàng/thành viên
+levels.json
+giveaways.json
+setups.json
+panels.json
+server_configs.json
+
+# Nhật ký lỗi hệ thống
+npm-debug.log*
+yarn-debug.log*
+.pnpm-debug.log*
+
+# Hệ điều hành sinh ra tự động
+.DS_Store
+Thumbs.db
